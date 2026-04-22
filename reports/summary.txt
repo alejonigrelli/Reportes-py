@@ -1,0 +1,29 @@
+================================================================================
+SALES ANALYTICS SUMMARY REPORT
+================================================================================
+
+Generated: 2026-04-15 14:30:01
+
+KEY PERFORMANCE INDICATORS
+--------------------------------------------------------------------------------
+Total Sales: $8,853.00
+Total Transactions: 26
+Average Transaction Value: $340.50
+Total Quantity: 74
+
+Date Range: 2024-01-05 00:00:00 to 2024-04-15 00:00:00
+
+TOP PRODUCTS
+--------------------------------------------------------------------------------
+               product  total_sales  quantity  avg_value
+         Notebook Dell          980         1      980.0
+           Notebook Hp          950         1      950.0
+         Notebook Asus          890         1      890.0
+       Notebook Lenovo          850         1      850.0
+Impresora Multifunción          720         1      720.0
+       Impresora Láser          650         1      650.0
+      Escritorio Gamer          500         1      500.0
+            Monitor 32          480         1      480.0
+     Escritorio Madera          420         1      420.0
+            Monitor 27          320         1      320.0
+

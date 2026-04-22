@@ -1,0 +1,27 @@
+Order_Date,Product_Name,Category,Quantity,Unit_Price,Total_Amount,Salesperson,Region
+2024-01-05,Notebook Lenovo,Electrónica,2,850,1700,Juan Pérez,Buenos Aires
+2024-01-08,Mouse Inalámbrico,Electrónica,5,25,125,Ana Gómez,Córdoba
+2024-01-10,Escritorio Oficina,Muebles,1,300,300,Carlos Díaz,Rosario
+2024-01-12,Silla Ergonómica,Muebles,2,220,440,Laura Torres,Buenos Aires
+2024-01-15,Monitor 24,Electrónica,3,180,540,Juan Pérez,La Plata
+2024-01-18,Teclado Mecánico,Electrónica,4,90,360,Ana Gómez,Córdoba
+2024-01-20,Impresora Láser,Electrónica,1,650,650,Carlos Díaz,Mendoza
+2024-01-22,Cartuchos de Tinta,Insumos,6,35,210,Laura Torres,Buenos Aires
+2024-02-02,Notebook HP,Electrónica,1,950,950,Juan Pérez,Buenos Aires
+2024-02-05,Silla Oficina,Muebles,3,180,540,Ana Gómez,Córdoba
+2024-02-08,Monitor 27,Electrónica,2,320,640,Carlos Díaz,Rosario
+2024-02-12,Router WiFi,Electrónica,4,110,440,Laura Torres,Mendoza
+2024-02-15,Escritorio Gamer,Muebles,1,500,500,Juan Pérez,La Plata
+2024-02-18,Mouse Gamer,Electrónica,5,45,225,Ana Gómez,Córdoba
+2024-02-20,Disco SSD 1TB,Electrónica,2,150,300,Carlos Díaz,Buenos Aires
+2024-03-03,Notebook Dell,Electrónica,1,980,980,Laura Torres,Rosario
+2024-03-06,Silla Ejecutiva,Muebles,2,260,520,Juan Pérez,Buenos Aires
+2024-03-10,Teclado Inalámbrico,Electrónica,4,60,240,Ana Gómez,Córdoba
+2024-03-14,Impresora Multifunción,Electrónica,1,720,720,Carlos Díaz,Mendoza
+2024-03-18,Resma A4,Insumos,10,8,80,Laura Torres,La Plata
+2024-03-22,Monitor 32,Electrónica,1,480,480,Juan Pérez,Buenos Aires
+2024-04-02,Notebook Asus,Electrónica,1,890,890,Ana Gómez,Córdoba
+2024-04-06,Escritorio Madera,Muebles,1,420,420,Carlos Díaz,Rosario
+2024-04-10,Silla Gamer,Muebles,2,310,620,Laura Torres,Buenos Aires
+2024-04-12,Auriculares Bluetooth,Electrónica,3,95,285,Juan Pérez,La Plata
+2024-04-15,Hub USB,Electrónica,6,25,150,Ana Gómez,Córdoba
