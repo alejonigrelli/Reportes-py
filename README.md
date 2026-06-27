@@ -315,7 +315,7 @@ Open source - Use freely for educational and commercial purposes.
 
 ## Author
 
-Your Name - Sales Analytics Portfolio Project
+Alejo Nigrelli - Sales Analytics Portfolio Project
 
 ## Contact & Support
 
